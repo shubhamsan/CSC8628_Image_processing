@@ -84,7 +84,7 @@ Alongside the main coursework, this repository contains Jupyter Notebooks and re
 
 ## 🚀 How to Run
 1. Clone the repository: 
-       git clone https://github.com/shubhamsan/Image_processing_CSC8628.git
+       git clone https://github.com/shubhamsan/CSC8628_Image_processing.git
 
 2. Ensure you have the required libraries installed: 
        pip install numpy scipy scikit-image scikit-learn matplotlib jupyter
